@@ -1,8 +1,11 @@
 # Power-BI-DAX
+
 This repository contains a Power BI dashboard created to analyze data and present insights through interactive visualizations.
 The report helps users understand trends, KPIs, and performance metrics effectively.
 
+
 🎯 Objectives
+
 
 Analyze raw data and convert it into meaningful insights
 
@@ -12,7 +15,10 @@ Track key performance indicators (KPIs)
 
 Support data-driven decision making
 
+
+
 🛠️ Tools & Technologies
+
 
 Power BI Desktop
 
@@ -34,7 +40,10 @@ Drill-down and drill-through functionality
 
 Clean and responsive layout
 
+
+
 🧮 Key Measures (DAX)
+
 
 Total Sales
 
